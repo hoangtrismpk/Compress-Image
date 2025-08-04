@@ -1,6 +1,7 @@
 import React, { useState, useCallback, useRef, useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
-import imageCompression, { Options } from 'browser-image-compression';
+import imageCompression from 'browser-image-compression';
+import type { Options } from 'browser-image-compression';
 
 type OutputFormat = 'auto' | 'jpeg' | 'png' | 'webp';
 
