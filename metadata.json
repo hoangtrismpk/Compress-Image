@@ -1,0 +1,5 @@
+{
+  "name": "Image Compressor",
+  "description": "A powerful client-side image compression tool that optimizes image file sizes without sacrificing quality.",
+  "requestFramePermissions": []
+}
